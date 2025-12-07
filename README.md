@@ -1,4 +1,8 @@
 # TennisProject
+
+> This repository is a fork of [yastrebksv/TennisProject](https://github.com/yastrebksv/TennisProject).  
+> Original work and idea by @yastrebksv. This fork contains custom modifications for further experiments and usage.
+
 Tennis analysis using deep learning and machine learning. <br>
 You can check this blog post https://medium.com/@kosolapov.aetp/tennis-analysis-using-deep-learning-and-machine-learning-a5a74db7e2ee for more details
 
